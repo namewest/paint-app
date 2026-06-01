@@ -1,0 +1,6 @@
+{
+  "name": "Air Gesture Paint",
+  "description": "An interactive real-time hand-gesture painting system using MediaPipe. Write in space, toggle a floating interface with your palm, pinch fingers to draw, dual-hand pinch to scale, and open index/middle fingers to dissipate writing into falling snow.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
